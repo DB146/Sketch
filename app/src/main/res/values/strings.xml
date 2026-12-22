@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Sketch</string>
+    <string name="canvas_content_description">Drawing canvas</string>
+    <string name="canvas_empty_hint">Start sketching</string>
+    <string name="mode_brush">Brush</string>
+    <string name="mode_eraser">Eraser</string>
+    <string name="action_reset_all">Reset</string>
+    <string name="cd_toggle_brush">Switch to brush mode</string>
+    <string name="cd_toggle_eraser">Switch to eraser mode</string>
+    <string name="cd_reset_canvas">Reset canvas</string>
+    <string name="cd_brush_size_slider">Brush size slider</string>
+    <string name="cd_color_swatch">Select ink color</string>
+    <string name="cd_custom_color">Open custom color picker</string>
+    <string name="label_size">Size</string>
+    <string name="label_size_value">%1$d px</string>
+    <string name="reset_dialog_title">Clear canvas?</string>
+    <string name="reset_dialog_body">This will erase everything you have drawn. This action cannot be undone.</string>
+    <string name="reset_dialog_confirm">Clear</string>
+    <string name="reset_dialog_cancel">Cancel</string>
+    <string name="color_picker_title">Custom color</string>
+    <string name="color_picker_hue">Hue</string>
+    <string name="color_picker_apply">Use color</string>
+    <string name="color_picker_cancel">Cancel</string>
+    <string name="color_name_ink">Ink</string>
+    <string name="color_name_graphite">Graphite</string>
+    <string name="color_name_vermilion">Vermilion</string>
+    <string name="color_name_sienna">Sienna</string>
+    <string name="color_name_ochre">Ochre</string>
+    <string name="color_name_forest">Forest</string>
+    <string name="color_name_cobalt">Cobalt</string>
+    <string name="color_name_indigo">Indigo</string>
+</resources>

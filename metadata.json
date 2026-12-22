@@ -1,0 +1,6 @@
+{
+  "name": "Sketch",
+  "description": "A minimalist sketchbook canvas with a brush size slider, color picker, eraser mode, and reset button.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
